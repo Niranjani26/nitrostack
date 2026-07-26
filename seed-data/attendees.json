@@ -1,0 +1,378 @@
+[
+  {
+    "id": "usr_001",
+    "name": "Elena Rostova",
+    "role": "Founder & CEO",
+    "company": "NeuralFlow AI",
+    "industry": "Artificial Intelligence",
+    "bio": "Building real-time agentic workflow orchestration for enterprise ops. Ex-ML Lead at Palantir.",
+    "looking_for": [
+      "Pre-Seed Funding",
+      "Enterprise Pilot Customers",
+      "Lead Frontend Architect"
+    ],
+    "offering": [
+      "ML Architecture Advice",
+      "Agent Deployment Frameworks",
+      "Warm Intro to Sequoia"
+    ],
+    "email": "elena@neuralflow.ai",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_ELENA_ROSTOVA_001",
+    "created_at": "2026-07-25T16:07:46.572Z"
+  },
+  {
+    "id": "usr_002",
+    "name": "Marcus Vance",
+    "role": "Managing Partner",
+    "company": "Apex Ventures",
+    "industry": "Venture Capital",
+    "bio": "$50M seed fund focusing on DeepTech, AI infrastructure, and Developer Tools. $250k - $1M checks.",
+    "looking_for": [
+      "AI Infrastructure Founders",
+      "Technical Co-founders",
+      "Developer Tooling Startups"
+    ],
+    "offering": [
+      "Pre-Seed Funding",
+      "Angel Investment",
+      "Go-To-Market Coaching",
+      "Board Mentorship"
+    ],
+    "email": "marcus@apexvc.com",
+    "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_MARCUS_VANCE_002",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_003",
+    "name": "Priya Sharma",
+    "role": "VP of Product",
+    "company": "FinScale Health",
+    "industry": "FinTech",
+    "bio": "Scaling financial tech for healthcare systems. Passionate about UX, compliance, and API integrations.",
+    "looking_for": [
+      "Security Compliance Experts",
+      "Design System Leads",
+      "Healthcare Enterprise Pilots"
+    ],
+    "offering": [
+      "FinTech API Consulting",
+      "Product Roadmap Reviews",
+      "Enterprise Pilot Customers"
+    ],
+    "email": "priya@finscalehealth.com",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_PRIYA_SHARMA_003",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_004",
+    "name": "David K. Chen",
+    "role": "Co-Founder & CTO",
+    "company": "QuantumPulse",
+    "industry": "DeepTech",
+    "bio": "MIT PhD candidate building room-temperature quantum sensor chips for industrial robotics.",
+    "looking_for": [
+      "Series A Lead VC",
+      "Hardware Manufacturing Partners",
+      "Commercial Sales VP"
+    ],
+    "offering": [
+      "Quantum Computing Expertise",
+      "Hardware Prototyping",
+      "DeepTech IP Strategy"
+    ],
+    "email": "david@quantumpulse.io",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_DAVID_CHEN_004",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_005",
+    "name": "Sophia Martinez",
+    "role": "Head of Design",
+    "company": "Studio Loom",
+    "industry": "Design & UX",
+    "bio": "Crafting world-class design systems and glassmorphic micro-animations for high-growth tech startups.",
+    "looking_for": [
+      "Early Stage Founders needing Design",
+      "Design System Leads",
+      "Fractional Design Roles"
+    ],
+    "offering": [
+      "UI/UX Audit",
+      "Design System Architectures",
+      "Product Strategy",
+      "Design System Leads"
+    ],
+    "email": "sophia@studioloom.design",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_SOPHIA_MARTINEZ_005",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_006",
+    "name": "Alexandre Laurent",
+    "role": "Angel Investor & Scout",
+    "company": "Solstice Angels",
+    "industry": "Venture Capital",
+    "bio": "Ex-Stripe VP. 35+ angel investments in B2B SaaS and DevTools. Active mentor at YC.",
+    "looking_for": [
+      "B2B SaaS Founders",
+      "Developer Tooling Startups",
+      "First-time Technical Founders"
+    ],
+    "offering": [
+      "Angel Investment",
+      "Pre-Seed Funding",
+      "Y-Combinator Application Prep",
+      "SaaS Pricing Advisory"
+    ],
+    "email": "alex@solsticeangels.com",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_ALEX_LAURENT_006",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_007",
+    "name": "Nisha Patel",
+    "role": "Lead Full-Stack Engineer",
+    "company": "ByteGrid",
+    "industry": "Software Engineering",
+    "bio": "10 yrs experience building distributed real-time WebSockets, React, Next.js, and Rust backends.",
+    "looking_for": [
+      "Technical Co-founder Role",
+      "High-Growth AI Startup",
+      "Rust Distributed Systems Projects"
+    ],
+    "offering": [
+      "Lead Frontend Architect",
+      "Full-Stack Development",
+      "System Scalability Reviews"
+    ],
+    "email": "nisha@bytegrid.dev",
+    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_NISHA_PATEL_007",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_008",
+    "name": "Tariq Al-Mansoor",
+    "role": "Founder",
+    "company": "EcoCharge Network",
+    "industry": "CleanTech",
+    "bio": "Building ultra-fast EV charging station software powered by predictive solar analytics.",
+    "looking_for": [
+      "Pre-Seed Funding",
+      "Hardware Prototyping",
+      "Government Sustainability Grants"
+    ],
+    "offering": [
+      "CleanTech Market Insights",
+      "Hardware-Software Integration",
+      "Energy Grid Data Access"
+    ],
+    "email": "tariq@ecocharge.net",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_TARIQ_ALMANSOOR_008",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_009",
+    "name": "Chloe Dupont",
+    "role": "Head of Developer Relations",
+    "company": "VectorDB Labs",
+    "industry": "Developer Tools",
+    "bio": "Fostering global developer communities around open-source vector databases and LLM toolchains.",
+    "looking_for": [
+      "Developer Tooling Startups",
+      "Hackathon Partnerships",
+      "AI Infrastructure Founders"
+    ],
+    "offering": [
+      "DevRel Strategy",
+      "Open-Source Community Growth",
+      "Developer Marketing",
+      "Sponsorships"
+    ],
+    "email": "chloe@vectordblabs.com",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_CHLOE_DUPONT_009",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_010",
+    "name": "Dr. Aris Thorne",
+    "role": "Chief Scientist",
+    "company": "SynthoGen Bio",
+    "industry": "BioTech",
+    "bio": "Generative AI models for de novo protein folding and synthetic biology therapeutics.",
+    "looking_for": [
+      "AI Infrastructure Founders",
+      "Compute Sponsorship",
+      "Series A Lead VC"
+    ],
+    "offering": [
+      "BioTech IP Strategy",
+      "ML for Biology Advisory",
+      "DeepTech Scientific Consulting"
+    ],
+    "email": "aris@synthogen.bio",
+    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_ARIS_THORNE_010",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_011",
+    "name": "Jessica Taylor",
+    "role": "Corporate Innovation Director",
+    "company": "Apex Global Bank",
+    "industry": "Enterprise Banking",
+    "bio": "Scouting early-stage fintech, fraud detection, and AI workflow tools to pilot in enterprise banking.",
+    "looking_for": [
+      "Enterprise Pilot Customers",
+      "FinTech API Consulting",
+      "B2B SaaS Founders"
+    ],
+    "offering": [
+      "Enterprise Pilot Customers",
+      "Banking Procurement Advisory",
+      "Corporate Sponsorship"
+    ],
+    "email": "jessica.taylor@apexbank.com",
+    "avatar": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_JESSICA_TAYLOR_011",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_012",
+    "name": "Vikram Sethi",
+    "role": "Growth & Sales Lead",
+    "company": "ScalePulse",
+    "industry": "Sales & Marketing",
+    "bio": "Helped 4 startups scale from $0 to $5M ARR. Specialist in outbound cold outreach and outbound AI.",
+    "looking_for": [
+      "Early Stage Founders needing Growth",
+      "B2B SaaS Founders",
+      "Sales Co-Founder Role"
+    ],
+    "offering": [
+      "Go-To-Market Coaching",
+      "Outbound Sales Playbooks",
+      "SaaS Pricing Advisory"
+    ],
+    "email": "vikram@scalepulse.io",
+    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_VIKRAM_SETHI_012",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_013",
+    "name": "Leo Zhang",
+    "role": "CS Student & Hackathon Builder",
+    "company": "Stanford University",
+    "industry": "Artificial Intelligence",
+    "bio": "Winner of 3 hackathons. Building open-source agentic UI frameworks in React and TypeScript.",
+    "looking_for": [
+      "Technical Co-founder Role",
+      "Angel Investment",
+      "ML Architecture Advice"
+    ],
+    "offering": [
+      "Full-Stack Development",
+      "Rapid Prototyping",
+      "Hackathon Partnerships"
+    ],
+    "email": "leo@stanford.edu",
+    "avatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_LEO_ZHANG_013",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_014",
+    "name": "Samantha Wu",
+    "role": "Corporate Partner Lead",
+    "company": "Google Cloud",
+    "industry": "Cloud Infrastructure",
+    "bio": "Managing startup credits, compute grants, and co-marketing programs for early-stage AI startups.",
+    "looking_for": [
+      "AI Infrastructure Founders",
+      "High-Growth AI Startup",
+      "Enterprise Pilot Customers"
+    ],
+    "offering": [
+      "Compute Sponsorship",
+      "Cloud Credits ($100k)",
+      "Go-To-Market Coaching"
+    ],
+    "email": "samanthawu@google.com",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_SAMANTHA_WU_014",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_015",
+    "name": "Ethan Brooks",
+    "role": "Student Entrepreneur",
+    "company": "MIT Sandbox",
+    "industry": "Software Engineering",
+    "bio": "Building AI-driven code audit tools for security teams. Looking for pilot partners and seed funds.",
+    "looking_for": [
+      "Pre-Seed Funding",
+      "Security Compliance Experts",
+      "Enterprise Pilot Customers"
+    ],
+    "offering": [
+      "Security Code Audits",
+      "Full-Stack Development",
+      "Open-Source Contributions"
+    ],
+    "email": "ebrooks@mit.edu",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_ETHAN_BROOKS_015",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_016",
+    "name": "Maya Lin",
+    "role": "Principal Investor",
+    "company": "Founders Fund",
+    "industry": "Venture Capital",
+    "bio": "Investing in non-obvious engineering breakthroughs. Writing $500k-$2M initial checks.",
+    "looking_for": [
+      "Technical Co-founders",
+      "DeepTech Startups",
+      "AI Infrastructure Founders"
+    ],
+    "offering": [
+      "Series A Lead VC",
+      "Pre-Seed Funding",
+      "Angel Investment",
+      "Board Mentorship"
+    ],
+    "email": "maya@foundersfund.com",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "qr_code_id": "QR_MAYA_LIN_016",
+    "created_at": "2026-07-25T16:07:46.575Z"
+  },
+  {
+    "id": "usr_1784996445965_460",
+    "name": "Pavan",
+    "role": "AI Engineer",
+    "company": "Wanda enterprises",
+    "industry": "Artificial Intelligence",
+    "bio": "Building next-gen AI agent systems.",
+    "looking_for": [
+      "Funding"
+    ],
+    "offering": [
+      "ML architecture"
+    ],
+    "email": "pavan123@gmail.com",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Pavan",
+    "password": "abc123",
+    "qr_code_id": "QR_PAVAN_1784996445965",
+    "created_at": "2026-07-25T16:20:45.965Z"
+  }
+]

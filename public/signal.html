@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal — Radar Detection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E141B;
+    --line:#2B3542;
+    --text:#EDF2F5;
+    --text-dim:#8A97A6;
+    --signal:#8B5CF6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--ink);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 24px;
+    overflow:hidden;
+  }
+  h1{ font-family:'Space Grotesk', sans-serif; }
+  button{ font-family:inherit; cursor:pointer; border:none; }
+
+  .hero-eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--signal);
+    margin-bottom:18px;
+  }
+
+  /* ---------- RADAR ---------- */
+  .radar-wrap{
+    position:relative;
+    width:340px; height:340px;
+    margin-bottom:8px;
+  }
+  .radar-ring{
+    position:absolute; inset:0;
+    border-radius:50%;
+    border:1px solid var(--line);
+  }
+  .radar-ring:nth-child(2){ inset:38px; }
+  .radar-ring:nth-child(3){ inset:76px; }
+  .radar-ring:nth-child(4){ inset:114px; }
+  .radar-sweep{
+    position:absolute; inset:0;
+    border-radius:50%;
+    background:conic-gradient(from 0deg, transparent 0deg, transparent 300deg, rgba(139,92,246,0.35) 340deg, rgba(139,92,246,0.7) 360deg);
+    animation:sweep 4s linear infinite;
+  }
+  @keyframes sweep{ to{ transform:rotate(360deg); } }
+  .blip{
+    position:absolute;
+    width:8px; height:8px;
+    border-radius:50%;
+    background:var(--text-dim);
+    box-shadow:0 0 0 rgba(139,92,246,0);
+  }
+  .blip.hit{
+    background:var(--signal);
+    animation:ping 2.6s ease-in-out infinite;
+  }
+  @keyframes ping{
+    0%,100%{ box-shadow:0 0 0 0 rgba(139,92,246,0.5); }
+    50%{ box-shadow:0 0 0 8px rgba(139,92,246,0); }
+  }
+
+  .hero-title{
+    font-size:clamp(28px, 5vw, 48px);
+    line-height:1.1;
+    font-weight:600;
+    max-width:640px;
+    margin-bottom:16px;
+  }
+  .hero-title em{ color:var(--signal); font-style:normal; }
+  .hero-sub{
+    max-width:460px;
+    color:var(--text-dim);
+    line-height:1.5;
+  }
+  .hero-sub .line-big{
+    display:block;
+    font-family:'Space Grotesk', sans-serif;
+    font-size:20px;
+    font-weight:600;
+    color:var(--text);
+    margin-bottom:6px;
+  }
+  .hero-sub .line-small{
+    display:block;
+    font-size:13px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="hero-eyebrow" id="heroEyebrow">// scanning room for attendees</div>
+
+  <div class="radar-wrap" id="radarWrap">
+    <div class="radar-ring"></div>
+    <div class="radar-ring"></div>
+    <div class="radar-ring"></div>
+    <div class="radar-ring"></div>
+    <div class="radar-sweep"></div>
+  </div>
+
+  <h1 class="hero-title" id="heroTitle">The right person is <em>ten feet away.</em></h1>
+  <p class="hero-sub" id="heroSub">
+    <span class="line-big">Cross Paths with Purpose</span>
+    <span class="line-small">For every meaningful acquaintance begins with intent.</span>
+  </p>
+
+<script>
+  // Score at/above which an attendee counts as a detected "hit" (pulsing blip).
+  const HIT_THRESHOLD = 70;
+
+  // Deterministic placement so the same attendee always lands in the same spot.
+  function positionForId(id, index){
+    let hash = 0;
+    for(let i=0;i<id.length;i++){ hash = (hash*31 + id.charCodeAt(i)) >>> 0; }
+    const angle = ((hash % 360) + index*47) % 360;
+    const radius = 15 + (hash % 35); // % out from center, stays inside the outer ring
+    const rad = angle * Math.PI/180;
+    return {
+      left: 50 + radius*Math.cos(rad),
+      top: 50 + radius*Math.sin(rad),
+    };
+  }
+
+  function renderBlips(matches){
+    const wrap = document.getElementById('radarWrap');
+    matches.forEach((m, i) => {
+      const pos = positionForId(m.user.id, i);
+      const b = document.createElement('div');
+      b.className = 'blip' + (m.score >= HIT_THRESHOLD ? ' hit' : '');
+      b.style.left = pos.left + '%';
+      b.style.top = pos.top + '%';
+      b.title = m.user.name + ' — ' + m.score + '% match';
+      wrap.appendChild(b);
+    });
+  }
+
+  function updateCopy(targetUser, hitCount){
+    const eyebrow = document.getElementById('heroEyebrow');
+    eyebrow.textContent = '// ' + hitCount + ' signal' + (hitCount === 1 ? '' : 's') + ' detected in room';
+  }
+
+  // Pulls live seeded attendee/match data from this app's own API instead of
+  // scattering fixed placeholder blips.
+  (async function loadRealAttendees(){
+    try{
+      const profilesRes = await fetch('/api/profiles');
+      const profilesJson = await profilesRes.json();
+      if (!profilesJson.success || !profilesJson.data.length) return;
+
+      // Default demo persona — same one the main app defaults to on load.
+      const targetUser = profilesJson.data[0];
+
+      const matchesRes = await fetch('/api/matches?userId=' + encodeURIComponent(targetUser.id));
+      const matchesJson = await matchesRes.json();
+      if (!matchesJson.success) return;
+
+      const matches = matchesJson.data.matches;
+      renderBlips(matches);
+      updateCopy(targetUser, matches.filter(m => m.score >= HIT_THRESHOLD).length);
+    } catch(e){
+      console.error('Signal: could not load live attendee data, is the server running?', e);
+    }
+  })();
+</script>
+
+</body>
+</html>
